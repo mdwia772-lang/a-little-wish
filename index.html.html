@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Wish from Maya ♡</title>
+<style>
+:root{--pink:#f6bfd0;--rose:#cf6e91;--ink:#704458}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:22px;font-family:Georgia,serif;color:var(--ink);background:linear-gradient(145deg,#ffe5ee,#fff7ed 55%,#f5e8ff);overflow-x:hidden}
+.float{position:fixed;color:#d987a5;opacity:.7;animation:drift 5s ease-in-out infinite;pointer-events:none}
+.a{top:8%;left:8%;font-size:26px}.b{top:17%;right:9%;font-size:22px;animation-delay:1s}.c{bottom:12%;left:12%;font-size:25px;animation-delay:2s}.d{bottom:17%;right:10%;font-size:28px;animation-delay:1.5s}
+@keyframes drift{50%{transform:translateY(-13px) rotate(12deg)}}
+.card{width:min(100%,680px);padding:clamp(25px,6vw,48px);background:#ffffffdc;border:1px solid white;border-radius:30px;box-shadow:0 18px 55px #ae5e7e2b;text-align:center}
+.kicker{font:11px Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#bd8198}
+h1{font-size:clamp(36px,8vw,56px);font-weight:normal;color:#c65f87;margin:13px 0 5px}
+.sub{font:italic 16px Arial,sans-serif;color:#a66c82}
+.decor{font-size:39px;margin:24px 0}
+button{border:0;border-radius:30px;padding:14px 24px;background:#d9799b;color:white;font-weight:bold;cursor:pointer;box-shadow:0 7px 18px #d9799b45}
+button:hover{background:#c9658b;transform:translateY(-1px)}
+.letter{display:none;text-align:left;white-space:pre-line;margin-top:26px;padding:23px;background:#fff9fb;border:1px dashed #e5a7bd;border-radius:19px;font:15px/1.85 Arial,sans-serif}
+.letter.show{display:block;animation:fade .6s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.sign{text-align:right;color:#c36588;font:italic 18px Georgia,serif;margin-top:20px}
+.foot{font:12px Arial,sans-serif;color:#bd8a9e;margin-top:25px}
+</style>
+</head>
+<body>
+<span class="float a">✧</span><span class="float b">♡</span><span class="float c">✦</span><span class="float d">♡</span>
+<main class="card">
+  <div class="kicker">a tiny letter, made with love</div>
+  <h1>A Little Wish<br>from Maya ♡</h1>
+  <div class="sub">for my favorite person in the world</div>
+  <div class="decor">🍓 🥛 🎀</div>
+  <button id="openBtn">Open your little letter ♡</button>
+  <section class="letter" id="letter">My dear, mochiiiku, my best gift in 2026. May your life be filled with blessings, always surrounded by good people, and kept away from all evil. May 2027 be a year filled with goodness for you, and may 2026 remain a beautiful year for you to remember.
+
+There are so many wishes I whisper in my prayers for you, and I hope every single one of them finds its way to becoming reality. May your life always be kept away from difficulties, may you always be blessed with abundant sustenance, and may you forever be protected from anything that could bring you harm.
+
+Thank you for being in my life, my strawberry mochi, my favorite milkbun. May the rest of your 2026 be filled with happiness, peace, and beautiful memories. I hope you are always surrounded by love, kindness, and countless blessings.
+    <div class="sign">With all my love,<br>Maya ♡</div>
+  </section>
+  <div class="foot">wrapped in wishes, sealed with love — from Maya ♡</div>
+</main>
+<script>
+document.getElementById('openBtn').addEventListener('click',function(){
+ const letter=document.getElementById('letter');letter.classList.toggle('show');
+ this.textContent=letter.classList.contains('show')?'Read it again, my love ♡':'Open your little letter ♡';
+});
+</script>
+</body>
+</html>
